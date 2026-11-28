@@ -16,8 +16,8 @@
 
 ## Java 与业务开发
 
+- **[外卖平台](https://gitee.com/sky_gcy/gggggg-999_java_project_sky_take_out)** · Spring Boot / MyBatis。实现菜品新增、分页、修改和删除。删除前检查在售状态及套餐关联。[打开工程实践演示](https://yang-cloud-0.github.io/#practice)
 - **[企业 IT 服务工单平台](https://github.com/yang-cloud-0/it-ticket-agent)** · Spring Boot / Redis / RabbitMQ。用请求 ID 去重，10 个线程并发提交时只入库 1 条。用 Redisson 锁和乐观锁处理并发抢单，并用死信队列实现 SLA 超时升级。33 个测试用例通过。
-- **[外卖平台](https://gitee.com/sky_gcy/gggggg-999_java_project_sky_take_out)** · Spring Boot / MyBatis。实现菜品管理接口，校验在售和套餐关联状态。[打开工程实践演示](https://yang-cloud-0.github.io/#practice)
 - **[文章管理系统](https://gitee.com/sky_gcy/news-management-system)** · Spring Boot / MySQL。实现文章分类、分页查询和增删改接口。
 
 ## Agent 与流式应用
