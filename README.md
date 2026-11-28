@@ -36,4 +36,4 @@
 </p>
 
 - **光绳守夜人** · 单指画圈封印的竖屏 Roguelike。[TapTap 试玩 DEMO](https://www.taptap.cn/app/1049641) · [GitHub 源码](https://github.com/yang-cloud-0/lightrope-keeper) · [作品展示](https://yang-cloud-0.github.io/#lightrope)
-- **听雨破墨** · Cocos Creator 水墨动作 Roguelite。[浏览器试玩](https://yang-cloud-0.github.io/play/tingyu/?v=menu-fix) · [GitHub 源码](https://github.com/yang-cloud-0/tingyu-pomo)
+- **听雨破墨** · Cocos Creator 水墨动作 Roguelite。[浏览器试玩](https://yang-cloud-0.github.io/play/tingyu/?v=compact-hud) · [GitHub 源码](https://github.com/yang-cloud-0/tingyu-pomo)
